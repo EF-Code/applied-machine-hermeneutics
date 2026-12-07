@@ -33,3 +33,9 @@ This demonstrates why the magnitude of an ablation is not by itself evidence of 
 In the [one-operand phase test](https://github.com/EF-Code/mechanism-twins/blob/main/docs/phase-shift.md), reversing a fitted Fourier edit reversed which signed output shift was more frequent. Yet the edit rarely produced the exact requested sum, lost to a per-example norm-matched PCA control, and increased the typical circular distance to the requested answer. Whole-token substitutions succeeded throughout; changing only the full value vector at fixed attention succeeded in 56.03% of probes.
 
 An evidence record should separate a directional association, exact counterfactual success, and error distance. In this setting, the known complex arithmetic reference predicts all three, while the learned value edit only passed the weak directional test. The comparison leaves open where the missing behavior comes from, including changes to attention weights when an operand is replaced.
+
+## Follow-up: preserve interactions when decomposing an intervention
+
+The [key/value audit](https://github.com/EF-Code/mechanism-twins/blob/main/docs/key-value-audit.md) compared isolated and joint changes to one operand. The value-only edit produced the exact shift in 58.27% of probes; the key-only edit did so in 3.35%. The joint edit reproduced ordinary token substitution (99.99%), while adding the two isolated context changes without their mixed term reached 51.66%.
+
+A component can be weak in isolation and still be consequential in combination. Record the isolated, joint, and interaction-omitting interventions when decomposing an effect. Compare a joint replay to a natural reference when possible, and label structural equivalences implied by the architecture as positive controls rather than mechanism discoveries. The [research log](https://github.com/EF-Code/mechanism-twins/blob/main/docs/research-log.md) preserves the chain of questions, results, and limits.
