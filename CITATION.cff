@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you cite this repository, cite the specific revision used."
+title: "Applied Machine Hermeneutics"
+type: software
+authors:
+  - given-names: Emmanuel
+    family-names: Francis
+repository-code: "https://github.com/EF-Code/applied-machine-hermeneutics"
