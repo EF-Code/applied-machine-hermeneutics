@@ -15,6 +15,6 @@ The three are not interchangeable. A model can pass a behavioral check while sev
 | Artifact | Scope | Status |
 |---|---|---|
 | [Evidence protocol](docs/evidence-protocol.md) | Record competing explanations, discriminating probes, and unresolved alternatives | Working protocol |
-| [Mechanism Twins](https://github.com/EF-Code/mechanism-twins) | Compare models that agree on ordinary inputs and respond differently to controlled changes | Reproducible XOR pilot |
+| [Mechanism Twins](https://github.com/EF-Code/mechanism-twins) | Compare models that agree on ordinary inputs and respond differently to controlled changes | Controlled XOR pilot and [blinded Colab study](https://github.com/EF-Code/mechanism-twins/blob/main/docs/blinded-interventions.md) |
 
-This repository houses the methodological work. Experiments live in their own repositories with their code, protocol, and results. The current pilot does not evaluate human transfer or show that its methods generalize to large models.
+This repository houses the methodological work. Experiments live in their own repositories with their code, protocol, and results. The current experiments do not evaluate human transfer or show that the methods generalize to large models.

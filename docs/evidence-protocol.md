@@ -20,3 +20,5 @@ This is a test of the evidence protocol with known alternatives. It is not evide
 ## Next question
 
 Can an explanation predict both the direction and magnitude of responses to new interventions after the relevant channels have been hidden or mixed? Keep a baseline that uses only input/output access and state explicitly when that baseline is allowed counterfactual inputs.
+
+See also [Research note: calibrating predictions of interventions](calibration-note.md), which applies this distinction to a held-out test on rotated activations.
