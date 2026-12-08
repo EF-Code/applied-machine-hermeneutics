@@ -87,3 +87,9 @@ A geometric diagnostic that can read held states is evidence of what a particula
 The [activation-budget study](https://github.com/EF-Code/mechanism-twins/blob/main/docs/activation-budget.md) increased the fit set from six to sixteen identities per operand while holding the features and per-example reconstruction objective fixed. Native exact shifts rose from 1.56% to 4.30%, but held displacement reconstruction and mean circular error both worsened. Prescribing a common edit size made the difference smaller; neither budget beat no edit.
 
 When measuring evidence scaling, keep held interventions and the learning objective fixed. Report edit norms and held activation reconstruction beside behavioral scores so an increase in exact hits is not mistaken for a better direction.
+
+## Follow-up: compare input geometry without adding evidence
+
+The [input-feature study](https://github.com/EF-Code/mechanism-twins/blob/main/docs/input-features.md) compared equal-width maps at the same fit budget and reconstruction loss. Circular anchors reduced native mean error relative to the lower Fourier bank (5.692 versus 6.560) and their shuffled control (6.609). The ordering persisted at matched size, but the no-edit reference was 2.986.
+
+Changing features can change native edit magnitude and effective regularization even if parameter count and nominal penalty are fixed. Include a geometry-destroying control, report native and normalized interventions, and distinguish a gain over another edit from a gain over abstention.
