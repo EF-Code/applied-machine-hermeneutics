@@ -81,3 +81,9 @@ An evaluation of context-sensitive explanations should separate context that cha
 The [rank-and-evidence audit](https://github.com/EF-Code/mechanism-twins/blob/main/docs/rank-evidence.md) compared held donor projections and fit-only predictions in the same PCA spaces. At rank 16 and the larger fit budget, native donor projections reproduced the exact counterfactual in 61.02% of probes versus 3.71% for the predictor. Removing the rank restriction raised native full replay to 98.23%, but barely changed the predictor. The projection advantage in exact hits persisted at a separately prescribed half-dose; neither half-dose arm beat no edit on pooled circular error.
 
 A geometric diagnostic that can read held states is evidence of what a particular representation can retain, not evidence that a predictor can recover those states. Report both access regimes and keep their conclusions separate. In this setting the results do not isolate the learner's evidence budget from its feature map or training objective.
+
+## Follow-up: test whether more evidence improves the direction or only increases edit size
+
+The [activation-budget study](https://github.com/EF-Code/mechanism-twins/blob/main/docs/activation-budget.md) increased the fit set from six to sixteen identities per operand while holding the features and per-example reconstruction objective fixed. Native exact shifts rose from 1.56% to 4.30%, but held displacement reconstruction and mean circular error both worsened. Prescribing a common edit size made the difference smaller; neither budget beat no edit.
+
+When measuring evidence scaling, keep held interventions and the learning objective fixed. Report edit norms and held activation reconstruction beside behavioral scores so an increase in exact hits is not mistaken for a better direction.
