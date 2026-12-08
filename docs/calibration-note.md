@@ -69,3 +69,9 @@ Record the calibration evidence, the fraction of cases edited, how often the edi
 The [output-risk experiment](https://github.com/EF-Code/mechanism-twins/blob/main/docs/intervention-aware.md) optimized compact key/value directions directly against the frozen transformer's predicted circular error. With equal fixed edit size, exact shifts increased from 4.67% to 6.28% relative to activation least squares, but mean circular error rose. The tuning-based policy improved on no edit in one checkpoint and tied in eleven. All 48 exact primary shifts from that policy came from one checkpoint.
 
 Record which interventions expose output labels to the learner. Report fit loss, held output error, edit coverage, and paired checkpoint effects separately. A pooled gain dominated by one checkpoint does not establish reliable error reduction or a recovered mechanism.
+
+## Follow-up: test whether context adds useful information
+
+The [context-conditioned audit](https://github.com/EF-Code/mechanism-twins/blob/main/docs/context-conditioned.md) kept trainable editor parameters and edit size fixed, then compared aligned context with no context and shuffled context. On the double holdout, aligned context reduced pooled error versus both edited controls, but produced only one more exact shift than the shared editor and more than doubled error versus no edit. Scrambling the fitted editor's input only at test preserved the pooled exact-hit count. These are different controls for training and inference.
+
+An evaluation of context-sensitive explanations should separate context that changes the model's mechanism from context that could help predict an approximate intervention. Hold out context and edited identities separately. Require useful absolute performance, not just an improvement over another harmful edit.
