@@ -63,3 +63,9 @@ A strong causal reference can diagnose what a fitted explanation is missing with
 The [selective intervention audit](https://github.com/EF-Code/mechanism-twins/blob/main/docs/error-calibration.md) reserved labeled outcomes from one set of operand identities for edit-strength calibration, then evaluated held identities. Across twelve models, the Fourier policy with abstention reduced pooled circular error by 5.1% versus leaving predictions unchanged, editing 17.6% of probes. It improved model-level error in four fits, tied in seven, and worsened one. Its additional gain over one calibrated edit strength was small.
 
 Record the calibration evidence, the fraction of cases edited, how often the edit helped or hurt, and what the system can do when the policy abstains. Score the no-edit reference separately; a reduction relative to a harmful intervention does not itself establish a useful intervention. A retrospective selector supplies an answer-aware ceiling for the observed action menu, not an attainable benchmark or causal mechanism.
+
+## Follow-up: distinguish the training objective from held effects
+
+The [output-risk experiment](https://github.com/EF-Code/mechanism-twins/blob/main/docs/intervention-aware.md) optimized compact key/value directions directly against the frozen transformer's predicted circular error. With equal fixed edit size, exact shifts increased from 4.67% to 6.28% relative to activation least squares, but mean circular error rose. The tuning-based policy improved on no edit in one checkpoint and tied in eleven. All 48 exact primary shifts from that policy came from one checkpoint.
+
+Record which interventions expose output labels to the learner. Report fit loss, held output error, edit coverage, and paired checkpoint effects separately. A pooled gain dominated by one checkpoint does not establish reliable error reduction or a recovered mechanism.
