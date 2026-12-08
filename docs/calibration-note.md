@@ -93,3 +93,9 @@ When measuring evidence scaling, keep held interventions and the learning object
 The [input-feature study](https://github.com/EF-Code/mechanism-twins/blob/main/docs/input-features.md) compared equal-width maps at the same fit budget and reconstruction loss. Circular anchors reduced native mean error relative to the lower Fourier bank (5.692 versus 6.560) and their shuffled control (6.609). The ordering persisted at matched size, but the no-edit reference was 2.986.
 
 Changing features can change native edit magnitude and effective regularization even if parameter count and nominal penalty are fixed. Include a geometry-destroying control, report native and normalized interventions, and distinguish a gain over another edit from a gain over abstention.
+
+## Follow-up: cross modifications rather than adding their separate gains
+
+The [objective and factorial study](https://github.com/EF-Code/mechanism-twins/blob/main/docs/objectives-factorial.md) first changed the training loss on fixed circular features, then crossed activation budget, feature map and objective on independent checkpoints. More data, circular anchors and a mixed objective gave 2.96% exact shifts versus 0.54% with the original settings, but mean circular error was slightly worse. Reverting the objective improved average error, although no learned variant beat leaving the model alone. Dose tuning abstained at every site for the full mixed combination.
+
+Report the combined condition and one-factor reversions on the same held units. Gains in one metric or in isolated experiments do not establish that criteria improve together. Include the no-edit reference and coverage so an apparently safer policy cannot hide that it acts on no cases.
