@@ -1,6 +1,6 @@
 # Applied Machine Hermeneutics
 
-Applied Machine Hermeneutics is Emmanuel Francis’s research program on turning explanations of computational artifacts into claims that can be tested. The practical question is not only whether an artifact produces the right output, but whether an explanation predicts what will happen on a new input or under a specified intervention.
+Applied Machine Hermeneutics is Emmanuel Francis’s proposed science of understanding artificial minds. It brings mechanistic interpretability, AI safety and cognitive engineering together around one objective: diagnose, explain and deliberately modify the computations that produce an AI system’s reasoning, with evidence that the explanation predicts behavior under intervention.
 
 The program distinguishes three outcomes:
 
@@ -14,6 +14,8 @@ The three are not interchangeable. A model can pass a behavioral check while sev
 
 | Artifact | Scope | Status |
 |---|---|---|
+| [Research program](docs/research-program.md) | Define the field, its scope, and its evidential standards | Working charter |
+| [ZetaReplay case protocol](docs/zetareplay-case-protocol.md) | Separate response-format changes from mathematical tactic selection | Proposed experiment |
 | [Evidence protocol](docs/evidence-protocol.md) | Record competing explanations, discriminating probes, and unresolved alternatives | Working protocol |
 | [Mechanism Twins](https://github.com/EF-Code/mechanism-twins) | Compare models that agree on ordinary inputs and respond differently to controlled changes | Controlled XOR pilot and [blinded Colab study](https://github.com/EF-Code/mechanism-twins/blob/main/docs/blinded-interventions.md) |
 
